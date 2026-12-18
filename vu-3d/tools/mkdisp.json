@@ -1,0 +1,9 @@
+[["load",{"file":"{ROOT}/orig/Vu-3D - Side B.tzx"}],
+ ["run",{"frames":100}],
+ ["key",{"name":"j"}],["run",{"frames":10}],
+ ["key",{"name":"sym+p"}],["run",{"frames":10}],
+ ["key",{"name":"sym+p"}],["run",{"frames":10}],
+ ["key",{"name":"enter"}],
+ ["run",{"frames":5000}],["run",{"frames":5000}],["run",{"frames":3000}],
+ ["save",{"file":"mcp/.cache/vu_disp.szx"}],
+ ["__copy",{"from":"mcp/.cache/vu_disp.szx","to":"{ROOT}/work/vu_disp_new.szx"}]]

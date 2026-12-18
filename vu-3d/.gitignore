@@ -1,0 +1,6 @@
+# The original tapes and anything holding the original code stay out of the repo.
+orig/
+build/
+work/
+shots/
+node_modules/
